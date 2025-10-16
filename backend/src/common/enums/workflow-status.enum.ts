@@ -1,0 +1,7 @@
+export enum WorkflowStatus {
+  ACTIVE = 'ACTIVE',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+  PENDING = 'PENDING',
+  ROLLED_BACK = 'ROLLED_BACK',
+}
